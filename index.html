@@ -3,20 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    
+    <title>Sweet Bakery</title>
 </head>
 <body>
-    <div class="container">
-        <div class="box">
-            <h1>Box 1</h1>
-            <img src="https://cdn-icons-png.flaticon.com/512/219/219983.png" alt="">
-            <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p> -->
-        </div>
-        
+    <header>
+        <h1>Sweet Bakery ❤</h1>
+            
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Menu</a>
+            <a href="#">Order</a>
+            <a href="#">Contact</a>
+        </nav>  
+    </header>
 
-    </div>
-    
+    <section class="hero">
+        <h2>Welcome to Sweet Bakery!</h2>
+        <p>Delicious pastries and sweet treats made with love!</p>
+    </section>
+
+    <section>
+        <h2>About Us</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis accusantium amet optio omnis laudantium commodi adipisci aut corporis! Quod, voluptatum?</p>
+    </section>
+
+    <section>
+        <h2>Our Products</h2>
+        
+        <div class="products">
+            <div class="cards">
+                <img src="https://static-assets-prod.fnp.com/images/pr/l/v20210701115924/choco-oreo-bunny-cake-1-kg_1.jpg" alt="">
+                <h3>Cake</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, autem?</p>
+            </div>
+
+            <div class="cards">
+                <img src="https://static-assets-prod.fnp.com/images/pr/l/v20210701115924/choco-oreo-bunny-cake-1-kg_1.jpg" alt="">
+                <h3>Cake</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, autem?</p>
+            </div>
+
+            <div class="cards">
+                <img src="https://static-assets-prod.fnp.com/images/pr/l/v20210701115924/choco-oreo-bunny-cake-1-kg_1.jpg" alt="">
+                <h3>Cake</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, autem?</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Full Menu Price List</h2>
+        <table>
+            <tr>
+                <th>Items</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Cake</td>
+                <td>₹500</td>
+            </tr>
+
+            <tr>
+                <td>Pastry</td>
+                <td>₹200</td>
+            </tr>
+            <tr>
+                <td>Cookies</td>
+                <td>₹100</td>
+            </tr>
+        </table>
+
+    </section>
+
+    <section>
+        <h2>Place Your Order</h2>
+        <p>Fill out the form below to place your order:</p>
+
+        <form action="#">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+            <br><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter Your Phone Number" required>
+            <br><br>
+            <label for="order">Select Product:</label>
+            <select name="order" id="order">
+                <option value="cake">Cake</option>
+                <option value="pastry">Pastry</option>
+                <option value="cookies">Cookies</option>
+            </select>
+            <br><br>
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" placeholder="Enter Quantity" required>
+            <br><br>
+            <button type="submit">Order Now</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Sweet Bakery. All rights reserved.</p>
+    </footer>
 </body>
 </html>
